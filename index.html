@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Isaac Orion portfolio</title>
+<meta name="description" content="Isaac Orion, mechanical engineering student at RIT. Projects: a rocket test rig bulkhead, a controller test jig, a rockwool seeding robot arm and a Sisyphus machine.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<style>
+:root{color-scheme:light;--teal:#00695f;--deep:#00453f;--pink:#c2176b;--ink:#10201e;--soft:#4b5c59;--line:#c9d5d2;--mist:#eaf3f1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,84px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:18px;font-weight:700;margin-bottom:6px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+.hero{background:var(--teal);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:clamp(28px,4vw,56px)}
+.hero p{font-size:clamp(18px,1.9vw,23px);line-height:1.4;margin-top:18px}
+.hero img{object-fit:contain;height:auto}
+.links{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px;font-weight:600}.links a{padding-block:9px}
+nav{background:var(--deep);color:#fff}
+nav .in{display:flex;overflow-x:auto;gap:28px;font-weight:600;font-size:16px}nav a{flex:none;padding-block:13px;text-decoration:none}nav a:hover{text-decoration:underline}
+section{padding-block:clamp(40px,5.5vw,76px);border-bottom:1px solid var(--line)}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 48px;align-items:end;margin-bottom:26px}
+.top p{font-size:19px;margin-top:12px;color:var(--soft)}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:3px 16px;font-size:15.5px}dt{color:var(--soft)}dd{margin:0;font-weight:600}
+.pics{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+figure{margin:0;display:flex;flex-direction:column;grid-column:span 4}
+figure>div{height:300px;background:var(--mist);overflow:hidden}
+.one>div{height:480px!important}.w6{grid-column:span 6}.w8{grid-column:span 8}.w3{grid-column:span 3}
+.tall>div{height:420px}.fit img{object-fit:contain}.white>div{background:#fff;border:1px solid var(--line)}.dark>div{background:#2d3542}.cad>div{background:#ecEFf1}
+figcaption{font-size:14.5px;line-height:1.4;color:var(--soft);padding-top:7px}
+.txt{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px 48px;margin-top:26px}
+ul{margin:0;padding-left:1.1em}li{margin-bottom:5px}li::marker{color:var(--pink)}
+.more{background:var(--mist);border:0}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 40px;margin-top:24px}
+.sk{margin-top:48px}footer{background:var(--teal);color:#fff;padding-block:34px}footer h2{margin-bottom:6px}
+@media screen and (max-width:760px){.hero .in,.top,.txt,.three{grid-template-columns:minmax(0,1fr)}.hero img{max-width:420px;margin:auto}
+figure,.w3,.w6,.w8{grid-column:span 12}.w3,.half{grid-column:span 6}figure>div,.tall>div,.one>div{height:auto!important;aspect-ratio:4/3}}
+@page{size:11in 8.5in;margin:0}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font-size:12.5px;line-height:1.42}nav{display:none}.in{max-width:none;padding-inline:.55in}.hero,section,.end{height:8.5in;break-after:page;break-inside:avoid;overflow:hidden}
+.hero .in{height:100%;grid-template-columns:1fr 1.05fr;align-content:center}.hero p{font-size:18px}h1{font-size:66px}h2{font-size:30px}h3{font-size:14px;margin-bottom:3px}
+section{padding-block:.42in;border:0}.top{grid-template-columns:1.6fr 1fr;margin-bottom:14px;gap:36px}.top p{font-size:14px;margin-top:7px}dl{font-size:12.5px;gap:1px 14px}
+.pics{gap:10px}figure>div{height:2.05in}.tall>div{height:2.75in}.one>div{height:4.1in!important}figcaption{font-size:11px;padding-top:4px}
+.txt{margin-top:14px;grid-template-columns:1.35fr 1fr;gap:36px}li{margin-bottom:3px}
+.end{break-after:auto;background:var(--mist);display:flex;flex-direction:column}.more{height:auto;flex:1;break-after:auto;font-size:14px}.more h3{font-size:16px}footer{padding-block:.4in;font-size:14px}}
+</style></head><body>
+<header class="hero"><div class="in"><div>
+<h1>Isaac Orion</h1>
+<p>Mechanical engineering student at RIT. I design parts in CAD, build them, test them and fix what the test shows.</p>
+<p>B.S. expected May 2030, M.S. expected December 2030.</p>
+<div class="links"><a href="mailto:isaacedwardorion@gmail.com">isaacedwardorion@gmail.com</a><a href="https://www.linkedin.com/in/isaacorion">linkedin.com/in/isaacorion</a><a href="https://github.com/HIPNIP">github.com/HIPNIP</a></div>
+</div><img src="img/arm-hero.jpg" alt="3D printed robot arm with a vacuum tube, next to a tray of 16 rockwool cubes"></div></header>
+<nav aria-label="Projects"><div class="in"><a href="#rocket">Rocket test rig</a><a href="#jig">Controller test jig</a><a href="#seeder">Rockwool seeder</a><a href="#sisyphus">Sisyphus machine</a><a href="#more">More builds</a></div></nav>
+<main>
+<section id="rocket"><div class="in">
+<div class="top"><div><h2>Bulkhead for a rocket test rig</h2><p>RIT Launch Initiative needs hardware to test a nitrous oxide and IPA propulsion system. I am designing the flat bulkhead that seals the tank on its test rig.</p></div>
+<dl><dt>My role</dt><dd>R&amp;D member, liquid propulsion</dd><dt>When</dt><dd>Fall 2026 to present</dd><dt>Tools</dt><dd>Fusion 360, Ansys</dd><dt>Status</dt><dd>Design in progress</dd></dl></div>
+<div class="pics">
+<figure class="w6 tall fit cad"><div><img src="img/bulkhead.jpg" alt="CAD of a round flat bulkhead with three threaded ports and an O-ring groove around its edge"></div><figcaption>My flat tank bulkhead, with its three ports and O-ring groove.</figcaption></figure>
+<figure class="w6 tall"><div><img src="img/ansys.jpg" alt="Ansys safety factor plot of the bulkhead on a laptop screen"></div><figcaption>Ansys safety factor plot of the bulkhead, October 2026. The lowest value in this run was 3.6.</figcaption></figure>
+<figure class="w6 fit cad"><div><img src="img/stack.jpg" alt="CAD of the bulkhead stack with an orange retaining ring inside a sleeve"></div><figcaption>The bulkhead stack: bulkhead and O-ring at the bottom, team retaining ring and sleeve above.</figcaption></figure>
+<figure class="w6 fit cad"><div><img src="img/stack-under.jpg" alt="The same bulkhead stack seen from below, showing the three ports and the O-ring"></div><figcaption>The same stack from below, with the three ports and the black O-ring.</figcaption></figure>
+</div>
+<div class="txt"><div><h3>What I did</h3><ul><li>Designed the flat tank bulkhead with 3 ORB ports and a 16-bolt retaining ring.</li><li>Checked the bulkhead in Ansys and built the CAD assembly for the test rig.</li></ul></div>
+<div><h3>What changed</h3><p>The bulkhead went through 12 saved versions between September and October 2026.</p></div></div>
+</div></section>
+<section id="jig"><div class="in">
+<div class="top"><div><h2>A jig that wears out game controllers on purpose</h2><p>Turtle Beach needed to press controller inputs over and over and log what happened. I built the endurance test jig that does it.</p></div>
+<dl><dt>My role</dt><dd>Engineering intern</dd><dt>When</dt><dd>October 2025 to April 2026</dd><dt>Tools</dt><dd>CAD, Arduino Mega, embedded C, C#</dd><dt>Status</dt><dd>Built and used for testing</dd></dl></div>
+<div class="pics">
+<figure class="w6 tall"><div><img src="img/jig-whole.jpg" alt="Gray 3D printed fixture with servos and press arms around an empty controller cradle"></div><figcaption>The jig with no controller in it. The servo arms press the inputs.</figcaption></figure>
+<figure class="w6 tall"><div><img src="img/jig-board.jpg" alt="Green board with two buck regulators and rows of servo leads plugged in"></div><figcaption>The board I designed and soldered, with the servo leads plugged in.</figcaption></figure>
+<figure class="w6"><div><img src="img/jig-servos.jpg" alt="Servos mounted against a lime green controller"></div><figcaption>Servos up against a controller.</figcaption></figure>
+<figure class="w6"><div><img src="img/jig-scope.jpg" alt="Oscilloscope probe touching a header pin on the board, with the scope behind it"></div><figcaption>Checking the board with an oscilloscope.</figcaption></figure>
+</div>
+<div class="txt"><div><h3>What I did</h3><ul><li>Designed the full electronics board, including where the buck regulators went.</li><li>Did all of the soldering, wiring and assembly.</li><li>Programmed an Arduino Mega in embedded C to drive 15 servos.</li><li>Wrote a C# Windows app to run the rig and log results.</li></ul></div>
+<div><h3>What changed</h3><p>My manager gave me starter CAD and starter code. The code was scrapped almost right away. The CAD got better through feedback I gave from real testing.</p></div></div>
+</div></section>
+<section id="seeder"><div class="in">
+<div class="top"><div><h2>A robot arm that plants seeds in rockwool</h2><p>Hydroponic growers start seeds in rockwool cubes, one at a time, by hand. A partner and I invented a tabletop machine to do it for them.</p></div>
+<dl><dt>My role</dt><dd>Co-inventor, team of two</dd><dt>When</dt><dd>2025 to 2026, engineering capstone</dd><dt>Tools</dt><dd>CAD, 3D printing, Arduino</dd><dt>Status</dt><dd>Prototype built</dd></dl></div>
+<div class="pics">
+<figure class="w6 tall"><div><img style="object-position:50% 0" src="img/seeder-arm2.jpg" alt="Green, teal and pink 3D printed arm with exposed gears, wired to its electronics box"></div><figcaption>The arm wired to its electronics box. The clear tube carries the vacuum.</figcaption></figure>
+<figure class="w6 tall"><div><img src="img/seeder-v1.jpg" alt="All green arm next to a laptop showing the CAD of its base"></div><figcaption>An earlier version, next to the CAD for its base.</figcaption></figure>
+<figure class="half"><div><img src="img/seeder-pump.jpg" alt="Small vacuum pump held in a stand with a transistor wired to it"></div><figcaption>Wiring the vacuum pump and its transistor.</figcaption></figure>
+<figure class="half"><div><img src="img/seeder-box.jpg" alt="Printed box holding an Arduino and a servo driver"></div><figcaption>The Arduino and servo driver in their printed box.</figcaption></figure>
+<figure class="fit white"><div><img src="img/seeder-sketch.jpg" alt="Pencil sketches of the jointed arm from four angles"></div><figcaption>Early sketches. We compared several ideas and picked a three-jointed arm.</figcaption></figure>
+</div>
+<div class="txt"><div><h3>What I did</h3><ul><li>Led the CAD for the arm.</li><li>Did the electrical work, including the soldering, and talked to people in industry to learn how to use transistors, resistors and diodes.</li><li>Programmed the arm in the Arduino IDE.</li></ul></div>
+<div><h3>How it did</h3><p>The arm sucks up a seed, moves over a cube and lets go, then goes back for the next one. In our tests the vacuum held its seed over a 5 inch move about 9 times out of 10. Our goal was 85%. Early on the arm could tip and had a big gap in it, so both went on the fix list.</p></div></div>
+</div></section>
+<section id="sisyphus"><div class="in">
+<div class="top"><div><h2>Sisyphus, a machine that never finishes</h2><p>A desk sculpture where a small figure pushes a rock crystal up a ramp. The rock rolls back around and the figure starts again.</p></div>
+<dl><dt>My role</dt><dd>Personal project</dd><dt>When</dt><dd>2026 to present</dd><dt>Tools</dt><dd>Fusion 360, 3D printing in PETG</dd><dt>Status</dt><dd>CAD done, printing first parts</dd></dl></div>
+<div class="pics">
+<figure class="w6 tall one fit cad"><div><img src="img/sis-top.jpg" alt="CAD from above of a ramp with a red rock and a curved return track"></div><figcaption>The figure and the red rock start at the bottom of the ramp. The curved track brings the rock back.</figcaption></figure>
+<figure class="w6 tall one fit cad"><div><img src="img/sis-front.jpg" alt="CAD from the front showing the ramp, guide rod, electronics box and a base engraved Sisyphus"></div><figcaption>The lift side, with the guide rod and electronics box. December 2026 CAD.</figcaption></figure>
+</div>
+<div class="txt"><div><h3>What I did</h3><ul><li>Designed the full machine in Fusion 360: ramp, moving carriage, return track, frame and electronics box.</li><li>Planned it around a stepper motor, an ESP32 and one 12V input.</li></ul></div>
+<div><h3>What's next</h3><p>Get the structure together and run the lift by hand. Then add the motor and electronics.</p></div></div>
+</div></section>
+<div class="end"><section class="more" id="more"><div class="in"><h2>More builds</h2><div class="three">
+<div><h3>Mailbox letter printer</h3><p>A Christmas gift for my mom. I send a letter online and a thermal printer inside a 3D printed mailbox prints it at her house. It runs on an ESP32-C3 with open-source Scribe Evolution firmware and one 12V supply. Working now, V2 in progress.</p></div>
+<div><h3>FRC Team Spyder 1622</h3><p>Mechanism Lead for two seasons. I designed a competition robot mechanism and led a sub-team through manufacture and integration. Team awards include the FIRST Impact Award.</p></div>
+<div><h3>Smart mirror</h3><p>A Raspberry Pi MagicMirror display with custom modules pulling live data from a developer API, plus a live video feed.</p></div>
+</div><h2 class="sk">Skills</h2><div class="three">
+<div><h3>CAD and analysis</h3><p>Fusion 360, Inventor, design for 3D printing, Ansys FEM, MATLAB.</p></div>
+<div><h3>Making</h3><p>3D printing in PLA and PETG, waterjet, mill, chopsaw, assembly and fixturing.</p></div>
+<div><h3>Electronics and code</h3><p>Soldering, wiring harnesses, 12V and 5V power, servos, steppers, Arduino, ESP32, Python, embedded C.</p></div>
+</div></div></section>
+<footer><div class="in"><h2>Get in touch</h2><div class="links"><a href="mailto:isaacedwardorion@gmail.com">isaacedwardorion@gmail.com</a><a href="https://www.linkedin.com/in/isaacorion">linkedin.com/in/isaacorion</a><a href="https://github.com/HIPNIP">github.com/HIPNIP</a></div></div></footer></div>
+</main></body></html>
